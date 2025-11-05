@@ -1,0 +1,6 @@
+ID,description,equipment_ID,status_code,reportedBy_ID,createdAt,createdBy,modifiedAt,modifiedBy
+f1a3b6c7-9d8e-4e5a-8a1f-2b3c9d7a1234,Oil leakage detected near valve, a5d8c9e1-4b7d-4c4a-9c53-2f4e7d9b1234,NEW,e9f4d1a7-2c5b-4b6f-8e1a-6f2b3d9c8a88,2025-10-01T09:15:00Z,nkulkarni,2025-10-01T09:20:00Z,nkulkarni
+a2b4c6d8-1f9e-4a5b-8c7d-3e4f9a8b2345,High vibration during operation,b9e1a2d3-7c8f-41b5-bb91-4e6c9d7a5678,IN_PROGRESS,b7e2f6a9-5d4c-4a3e-9b1f-2e8a7c6d2f34,2025-09-20T11:45:00Z,rsharma,2025-09-25T13:30:00Z,averma
+c3d5e7f9-2a1b-4c8d-9e2f-4f5a8b9c3456,Temperature sensor malfunction,c4f7b1a9-39e5-4f71-8a0e-8b1a2e4d9123,RESOLVED,a3b1c5d7-9e8f-4c2a-8b0d-7a3f9e6b1d21,2025-08-18T07:30:00Z,mjagtap,2025-08-20T08:00:00Z,ppatel
+d4e6f8a1-3b2c-4d9e-8f1a-5b6c9d0e4567,Motor making unusual noise,d1a3f6b7-1d4a-4b9c-87f2-0b7a8f9c3456,ON_HOLD,c1d9e8b4-3f7a-4e6b-a5c3-1a2b9f7e5a66,2025-07-22T10:50:00Z,ppatel,2025-07-24T11:45:00Z,supervisor
+e5f7a9b2-4c3d-5e0f-9a2b-6c7d8e1f5678,Power supply failure,e6b2d3a5-9f6b-4e2f-a5e1-1b2c3d4e6789,ESCALATED,d5a3b7c2-8f1e-4d6a-9e2f-4c3b8a9d5f77,2025-10-05T14:05:00Z,averma,2025-10-06T09:15:00Z,admin

@@ -1,0 +1,6 @@
+ID,name,username,email,role_code,createdAt,createdBy,modifiedAt,modifiedBy
+a3b1c5d7-9e8f-4c2a-8b0d-7a3f9e6b1d21,Medhavi Jagtap,mjagtap,medhavi.jagtap@example.com,ADMIN,2025-01-10T09:30:00Z,system,2025-03-15T10:00:00Z,admin
+b7e2f6a9-5d4c-4a3e-9b1f-2e8a7c6d2f34,Rajesh Sharma,rsharma,rajesh.sharma@example.com,TECH,2025-02-18T11:45:00Z,admin,2025-04-02T14:20:00Z,supervisor
+c1d9e8b4-3f7a-4e6b-a5c3-1a2b9f7e5a66,Pooja Patel,ppatel,pooja.patel@example.com,MANAGER,2025-03-05T08:20:00Z,system,2025-05-10T09:15:00Z,admin
+d5a3b7c2-8f1e-4d6a-9e2f-4c3b8a9d5f77,Ankit Verma,averma,ankit.verma@example.com,OPERATOR,2025-04-12T10:10:00Z,admin,2025-06-01T11:00:00Z,admin
+e9f4d1a7-2c5b-4b6f-8e1a-6f2b3d9c8a88,Neha Kulkarni,nkulkarni,neha.kulkarni@example.com,INSPECTOR,2025-05-22T07:55:00Z,system,2025-08-11T08:30:00Z,supervisor

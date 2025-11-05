@@ -1,0 +1,7 @@
+code,name,criticality
+ACTIVE,Active,3
+INACTIVE,Inactive,1
+MAINTENANCE,Under Maintenance, 2
+DECOMMISSIONED,Decommissioned,1
+FAULTY,Faulty,0
+STANDBY,On Standby,0

@@ -1,0 +1,9 @@
+code,name
+NEW,New
+IN_PROGRESS,In Progress
+RESOLVED,Resolved
+REOPENED,Reopened
+CLOSED,Closed
+CANCELLED,Cancelled
+ON_HOLD,On Hold
+ESCALATED,Escalated

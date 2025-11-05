@@ -1,0 +1,9 @@
+code,name
+OPEN,Open
+IN_PROGRESS,In Progress
+ON_HOLD,On Hold
+COMPLETED,Completed
+CANCELLED,Cancelled
+FAILED,Failed
+REVIEW,Under Review
+CLOSED,Closed
